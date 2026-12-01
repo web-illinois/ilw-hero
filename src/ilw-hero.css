@@ -4,7 +4,7 @@ ilw-hero {
   --ilw-hero--font: 700 2.25rem/2.25rem var(--ilw-hero--font-style);
   --ilw-hero--background: var(--ilw-color--heading);
   --ilw-hero--text-color: var(--ilw-color--background);
-  --ilw-hero--text-width: 40%;
+  --ilw-hero--text-width: 75%;
   --ilw-hero--shadow-color: rgba(0, 0, 0, 1);
   --ilw-hero--background-tint: none;
 }
@@ -132,6 +132,13 @@ ilw-hero[focus="left"] img {
 }
 ilw-hero[focus="right"] img {
   object-position: right;
+}  
+
+ilw-hero[align="left"] ul.ilw-buttons, ilw-hero[align="top-left"] ul.ilw-buttons, ilw-hero[align="bottom-left"] ul.ilw-buttons {
+      justify-content: flex-start;
+}  
+ilw-hero[align="right"] ul.ilw-buttons, ilw-hero[align="top-right"] ul.ilw-buttons, ilw-hero[align="bottom-right"] ul.ilw-buttons {
+      justify-content: flex-end;
 }  
 
 @media (min-width: 576px) {

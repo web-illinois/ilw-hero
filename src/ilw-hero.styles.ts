@@ -76,6 +76,14 @@ img {
   padding: 18px 0 36px 0;
 }
 
+ .content-inner.left {
+    text-align: left;
+ }
+
+.content-inner.right {
+    text-align: right;
+ }
+
 @media (min-width: 576px) {
     .content-inner {
         padding: 36px 0px 72px;
