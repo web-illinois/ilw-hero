@@ -134,6 +134,13 @@ ilw-hero[focus="right"] img {
   object-position: right;
 }  
 
+ilw-hero[align="left"] ul.ilw-buttons, ilw-hero[align="top-left"] ul.ilw-buttons, ilw-hero[align="bottom-left"] ul.ilw-buttons {
+      justify-content: flex-start;
+}  
+ilw-hero[align="right"] ul.ilw-buttons, ilw-hero[align="top-right"] ul.ilw-buttons, ilw-hero[align="bottom-right"] ul.ilw-buttons {
+      justify-content: flex-end;
+}  
+
 @media (min-width: 576px) {
   ilw-hero {
     --ilw-hero--height: 315px;
