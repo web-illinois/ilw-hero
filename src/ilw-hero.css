@@ -106,7 +106,8 @@ ilw-hero[theme="orange"] {
 }
 
 ilw-hero[theme="blue"] {
-  --ilw-color--background: white;
+  --ilw-hero--background: var(--ilw-color--blue--background);
+  --ilw-hero--text-color: var(--ilw-color--blue--text);
 }
   
 ilw-hero[theme="white"] {
